@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Vas Ice Yoghurt — Design tokens
+   ========================================================================== */
+
+:root {
+  /* Brand palette */
+  --wine-950: #45071b;
+  --wine-900: #5a0c23;
+  --wine-800: #7a1231;
+  --wine-700: #8e1b3c;
+  --wine-600: #a3284a;
+  --wine-500: #bd3f5f;
+
+  --gold-700: #9a6b2c;
+  --gold-600: #b6863f;
+  --gold-500: #c99a5b;
+  --gold-200: #ecdcbe;
+
+  --cream: #fdf8f0;
+  --cream-2: #fbf2e4;
+  --beige: #f5ead8;
+  --blush: #fbe6e7;
+  --blush-deep: #f7d3d6;
+  --white: #ffffff;
+
+  /* Text */
+  --ink: #341018;
+  --body-text: #6f5a5f;
+  --muted: #8c777c;
+  --on-wine: #fdf8f0;
+  --on-wine-muted: rgba(253, 248, 240, 0.78);
+
+  /* Lines & surfaces */
+  --line: rgba(122, 18, 49, 0.12);
+  --line-strong: rgba(122, 18, 49, 0.22);
+  --surface: var(--white);
+
+  /* Status */
+  --success: #2f7d4f;
+  --danger: #b3261e;
+
+  /* Radius */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* Shadows */
+  --sh-xs: 0 1px 2px rgba(69, 7, 27, 0.06);
+  --sh-sm: 0 4px 14px rgba(69, 7, 27, 0.07);
+  --sh-md: 0 12px 30px rgba(69, 7, 27, 0.1);
+  --sh-lg: 0 24px 60px rgba(69, 7, 27, 0.16);
+  --sh-wine: 0 14px 34px rgba(122, 18, 49, 0.28);
+
+  /* Type */
+  --font-serif: 'Playfair Display', 'Times New Roman', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container: 1200px;
+  --container-wide: 1320px;
+  --gutter: 20px;
+  --nav-h: 76px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 220ms;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --nav-h: 66px;
+    --gutter: 16px;
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vas Ice Yoghurt">
+  <defs>
+    <linearGradient id="wine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A1E42" />
+      <stop offset="1" stop-color="#5A0C23" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#wine)" />
+  <path d="M20 16h7l5 17 5-17h7L33.5 48h-3L20 16z" fill="#FFFFFF" />
+  <path d="M42 18c4 0 7 3 7 7-4 0-7-3-7-7z" fill="#B6863F" />
+</svg>
